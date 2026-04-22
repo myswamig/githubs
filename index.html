@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SwamiG Institute GitHub Repository Table</title>
+  <style>
+    :root{
+      --bg:#0b0b12;
+      --panel:#151522;
+      --panel2:#1d1d2e;
+      --line:#343452;
+      --text:#f4efe3;
+      --muted:#cdbf9b;
+      --gold:#d4af37;
+      --purple:#7a4cff;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:Arial, Helvetica, sans-serif;
+      background:linear-gradient(180deg,var(--bg),#12121d);
+      color:var(--text);
+      line-height:1.45;
+    }
+    .wrap{
+      max-width:1200px;
+      margin:0 auto;
+      padding:32px 18px 60px;
+    }
+    .hero{
+      background:linear-gradient(135deg, rgba(122,76,255,.18), rgba(212,175,55,.12));
+      border:1px solid var(--line);
+      border-radius:18px;
+      padding:28px 22px;
+      margin-bottom:28px;
+      box-shadow:0 10px 30px rgba(0,0,0,.28);
+    }
+    h1{
+      margin:0 0 8px;
+      color:var(--gold);
+      font-size:2rem;
+      letter-spacing:.4px;
+    }
+    .sub{
+      margin:0;
+      color:var(--muted);
+      font-size:1rem;
+    }
+    .section{
+      margin:26px 0;
+      background:var(--panel);
+      border:1px solid var(--line);
+      border-radius:18px;
+      overflow:hidden;
+      box-shadow:0 8px 24px rgba(0,0,0,.22);
+    }
+    .section h2{
+      margin:0;
+      padding:16px 18px;
+      background:var(--panel2);
+      color:var(--gold);
+      font-size:1.15rem;
+      border-bottom:1px solid var(--line);
+    }
+    table{
+      width:100%;
+      border-collapse:collapse;
+    }
+    th, td{
+      padding:12px 14px;
+      border-bottom:1px solid rgba(255,255,255,.08);
+      text-align:left;
+      vertical-align:top;
+    }
+    th{
+      background:rgba(122,76,255,.12);
+      color:var(--gold);
+      font-size:.95rem;
+    }
+    td{
+      color:var(--text);
+      font-size:.95rem;
+    }
+    tr:hover td{
+      background:rgba(255,255,255,.03);
+    }
+    .repo{
+      font-weight:700;
+      color:#ffffff;
+    }
+    .muted{
+      color:var(--muted);
+    }
+    .footer{
+      margin-top:26px;
+      color:var(--muted);
+      text-align:center;
+      font-size:.95rem;
+    }
+    @media (max-width: 760px){
+      th, td{
+        padding:10px 9px;
+        font-size:.9rem;
+      }
+      h1{
+        font-size:1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <h1>SwamiG Institute GitHub Repository Structure</h1>
+      <p class="sub">Organized HTML table based on the handwritten GitHub repo map.</p>
+    </div>
+
+    <section class="section">
+      <h2>1. SGI Core Systems</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Title</th>
+            <th>Repository Name</th>
+            <th>Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Main Platform</td><td class="repo">myswamig</td><td>Central SGI repository</td></tr>
+          <tr><td>Applications</td><td class="repo">swamig-application</td><td>User application system</td></tr>
+          <tr><td>Submission Handler</td><td class="repo">swamig-submit</td><td>Form processing</td></tr>
+          <tr><td>Hosting</td><td class="repo">cloudflare</td><td>Deployment infrastructure</td></tr>
+          <tr><td>Temple Integration</td><td class="repo">ifamystictemple</td><td>Temple connection</td></tr>
+          <tr><td>Website</td><td class="repo">website</td><td>Main site framework</td></tr>
+          <tr><td>Email System</td><td class="repo">emailer</td><td>Email automation</td></tr>
+          <tr><td>Identity Node</td><td class="repo">UtahSwami</td><td>System grouping label</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="section">
+      <h2>2. Baba Koleoso GitHub Repositories</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Title</th>
+            <th>Repository Name</th>
+            <th>Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Maat System</td><td class="repo">qmmaat</td><td>Maat-based work</td></tr>
+          <tr><td>Lesson Module</td><td class="repo">l2g1</td><td>Training module</td></tr>
+          <tr><td>Karade Lineage</td><td class="repo">karade</td><td>Lineage materials</td></tr>
+          <tr><td>Lesson Module</td><td class="repo">l2g3</td><td>Training module</td></tr>
+          <tr><td>Combined Lessons</td><td class="repo">l2gAll</td><td>All lesson sets</td></tr>
+          <tr><td>JTP Program</td><td class="repo">jtp</td><td>Journey Toward Priesthood</td></tr>
+          <tr><td>Lesson Module</td><td class="repo">l2g2</td><td>Training module</td></tr>
+          <tr><td>Lecture</td><td class="repo">karadelecture</td><td>Teaching materials</td></tr>
+          <tr><td>Oracle System</td><td class="repo">oracle</td><td>Divination system</td></tr>
+          <tr><td>Lesson Module</td><td class="repo">l2g4</td><td>Training module</td></tr>
+          <tr><td>Lineage Archive</td><td class="repo">babasofkarade</td><td>Historical content</td></tr>
+          <tr><td>Utility</td><td class="repo">dret</td><td>Misc system</td></tr>
+          <tr><td>HTML Page</td><td class="repo">l2.html</td><td>Web file</td></tr>
+          <tr><td>Divination</td><td class="repo">20-4-7</td><td>Casting system</td></tr>
+          <tr><td>Maat Variant</td><td class="repo">maq9</td><td>Variant system</td></tr>
+          <tr><td>Testing</td><td class="repo">test</td><td>Test environment</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="section">
+      <h2>3. Ifa Mystic Temple / Fasuuruate</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Title</th>
+            <th>Repository Name</th>
+            <th>Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Temple Repo</td><td class="repo">ifamystictemple.github</td><td>Main temple GitHub</td></tr>
+          <tr><td>Priestess Node</td><td class="repo">iyafalanlu</td><td>Iya Falanlu content</td></tr>
+          <tr><td>Lineage</td><td class="repo">karade</td><td>Karade integration</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="section">
+      <h2>4. Baba Omiyale / myswamig2 System</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Title</th>
+            <th>Repository Name</th>
+            <th>Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Main Repo</td><td class="repo">myswamig2.github</td><td>Secondary SGI system</td></tr>
+          <tr><td>Divination</td><td class="repo">qdmy</td><td>System node</td></tr>
+          <tr><td>Iyawo Training</td><td class="repo">iyawo2</td><td>Training module</td></tr>
+          <tr><td>Divination</td><td class="repo">26-4</td><td>Casting system</td></tr>
+          <tr><td>Iyawo Core</td><td class="repo">iyawo</td><td>Training system</td></tr>
+          <tr><td>Body Temple</td><td class="repo">bodytemple</td><td>Temple body concept</td></tr>
+          <tr><td>Advanced Iyawo</td><td class="repo">iyawo4,5</td><td>Advanced training</td></tr>
+          <tr><td>Iyawo Module</td><td class="repo">iyawo3</td><td>Training module</td></tr>
+          <tr><td>Divination</td><td class="repo">4cowrie</td><td>Core system</td></tr>
+          <tr><td>Training Phase</td><td class="repo">onthemat</td><td>Iyawo stage</td></tr>
+          <tr><td>Practice</td><td class="repo">practice</td><td>Training exercises</td></tr>
+          <tr><td>Leadership</td><td class="repo">chief</td><td>Leadership module</td></tr>
+          <tr><td>Divination</td><td class="repo">16cowrie</td><td>Expanded system</td></tr>
+          <tr><td>Society</td><td class="repo">ogboni</td><td>Cultural system</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="section">
+      <h2>5. Opele / Physics / External Systems</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Title</th>
+            <th>Repository Name</th>
+            <th>Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Opele System</td><td class="repo">myopele</td><td>Divination system</td></tr>
+          <tr><td>Maat System</td><td class="repo">maat</td><td>Balance principles</td></tr>
+          <tr><td>Obi System</td><td class="repo">obiorisha</td><td>Obi divination</td></tr>
+          <tr><td>Warrior System</td><td class="repo">warriors</td><td>Warrior teachings</td></tr>
+          <tr><td>Priesthood</td><td class="repo">priest</td><td>Priest training</td></tr>
+          <tr><td>Opele Variant</td><td class="repo">orishapele</td><td>Orisha-based opele</td></tr>
+          <tr><td>Sacred Objects</td><td class="repo">ilekes</td><td>Spiritual tools</td></tr>
+          <tr><td>Awo System</td><td class="repo">awo-opele</td><td>Awo integration</td></tr>
+          <tr><td>Priesthood Path</td><td class="repo">priesthood</td><td>Full priest training</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="section">
+      <h2>6. Additional / Utility Repositories</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Title</th>
+            <th>Repository Name</th>
+            <th>Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Ileke Repo</td><td class="repo">ilekes.github</td><td>Sacred items</td></tr>
+          <tr><td>Priest Node</td><td class="repo">priest</td><td>Priest content</td></tr>
+          <tr><td>Dual System</td><td class="repo">twoswamig</td><td>Dual structure</td></tr>
+          <tr><td>Identity</td><td class="repo">DrSwamiG</td><td>Personal node</td></tr>
+          <tr><td>Training</td><td class="repo">onthemat</td><td>Practice layer</td></tr>
+          <tr><td>Obi System</td><td class="repo">obi</td><td>Divination</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="section">
+      <h2>7. Supporting Systems</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Title</th>
+            <th>Repository Name</th>
+            <th>Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>16 Cowrie</td><td class="repo">16cowrie.github</td><td>Divination site</td></tr>
+          <tr><td>Email System</td><td class="repo">sgi-mailgun</td><td>Email infrastructure</td></tr>
+          <tr><td>Restricted Access</td><td class="repo">iyawo-only</td><td>Private training</td></tr>
+          <tr><td>Awo System</td><td class="repo">awo (8,1,76543)</td><td>Numeric system</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="section">
+      <h2>8. Miscellaneous</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Title</th>
+            <th>Repository Name</th>
+            <th>Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Leadership</td><td class="repo">myleadership</td><td>Leadership content</td></tr>
+          <tr><td>Expansion Repo</td><td class="repo">myswamig3</td><td>Extended system</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <div class="footer">
+      SwamiG Institute GitHub Repository Table
+    </div>
+  </div>
+</body>
+</html>
